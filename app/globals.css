@@ -1,0 +1,12 @@
+/* Tailwind v4 entry */
+@import "tailwindcss";
+
+/* (optional) a few sensible base styles */
+html, body, #__next {
+  height: 100%;
+}
+body {
+  margin: 0;
+}
+
+/* you can add custom utilities or layers later if you want */
